@@ -1,8 +1,8 @@
 {
-  "version": "1.6.38.15",
-  "url": "https://raw.githubusercontent.com/iwangca/AikaRutenSync-releases/main/AikaRutenSync-Setup-1.6.38.15.exe",
-  "sha256": "933326c2d63737ef237ff7560ab652e49da81b78c24f1767a99ae5354078a955",
-  "portable_url": "https://raw.githubusercontent.com/iwangca/AikaRutenSync-releases/main/AikaRutenSync-Portable-1.6.38.15.zip",
-  "portable_sha256": "11a37a1d853f51606e23894f316abf180217e8c4259f01e210d648b00b8036eb",
-  "published_at": "2026-10-04T12:19:31Z"
+  "version": "1.6.38.16",
+  "url": "https://raw.githubusercontent.com/iwangca/AikaRutenSync-releases/main/AikaRutenSync-Setup-1.6.38.16.exe",
+  "sha256": "c4ba5d9978bfd92b7dd42b3156cbd9e0632c344dc9c7e503f92e1725ddf35d5d",
+  "portable_url": "https://raw.githubusercontent.com/iwangca/AikaRutenSync-releases/main/AikaRutenSync-Portable-1.6.38.16.zip",
+  "portable_sha256": "c3c0a3c425fcc40150c36f4d104643b6e1a67739fdefe134c06e6ed88fba3e16",
+  "published_at": "2026-11-13T20:11:09Z"
 }
